@@ -172,16 +172,28 @@
         };
     };
 
+    behaviors {
+        command_tilde: command_tilde {
+            compatible = "zmk,behavior-mod-morph";
+            label = "COMMAND_TILDE";
+            bindings = <&kp TAB>, <&kp GRAVE>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LGUI)>;
+            keep-mods = <(MOD_LGUI)>;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
         base_layer {
             display-name = "BASE";
             bindings = <
-&kp TAB        &kp Q       &kp W       &kp E          &kp R          &kp T          &kp Y        &kp U         &kp I        &kp O       &kp P               &kp BSPC
-&mt LCTRL ESC  &mt LGUI A  &mt LALT S  &mt LCTRL D    &mt LSHFT F    &kp G          &kp H        &mt RSHFT J   &mt RCTRL K  &mt RALT L  &mt RGUI SEMICOLON  &kp SQT
-&kp LSHFT      &kp Z       &kp X       &kp C          &kp V          &kp B          &kp N        &kp M         &kp COMMA    &kp DOT     &kp FSLH            &hyper
-                                       &lt MEDIA ESC  &lt NAV SPACE  &lt MOUSE TAB  &lt SYM RET  &lt NUM BSPC  &lt FUN DEL
+&command_tilde  &kp Q       &kp W       &kp E          &kp R          &kp T          &kp Y        &kp U         &kp I        &kp O       &kp P               &kp BSPC
+&mt LCTRL ESC   &mt LGUI A  &mt LALT S  &mt LCTRL D    &mt LSHFT F    &kp G          &kp H        &mt RSHFT J   &mt RCTRL K  &mt RALT L  &mt RGUI SEMICOLON  &kp SQT
+&kp LSHFT       &kp Z       &kp X       &kp C          &kp V          &kp B          &kp N        &kp M         &kp COMMA    &kp DOT     &kp FSLH            &hyper
+                                        &lt MEDIA ESC  &lt NAV SPACE  &lt MOUSE TAB  &lt SYM RET  &lt NUM BSPC  &lt FUN DEL
             >;
         };
 
