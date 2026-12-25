@@ -179,8 +179,8 @@
             bindings = <&kp TAB>, <&kp GRAVE>;
 
             #binding-cells = <0>;
-            mods = <(MOD_LGUI)>;
-            keep-mods = <(MOD_LGUI)>;
+            mods = <(MOD_RGUI)>;
+            keep-mods = <(MOD_RGUI)>;
         };
     };
 
