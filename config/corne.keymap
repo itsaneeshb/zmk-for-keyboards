@@ -202,7 +202,7 @@
             bindings = <
 &none  &none     &none     &none      &none      &none  &kp LG(LS(Z))  &kp LG(V)  &kp LG(C)  &kp LG(X)  &kp LG(Z)  &none
 &none  &kp LGUI  &kp LALT  &kp LCTRL  &kp LSHFT  &none  &kp LEFT       &kp DOWN   &kp UP     &kp RIGHT  &kp CAPS   &none
-&none  &none     &none     &none      &none      &none  &kp INS        &kp HOME   &kp PG_DN  &kp PG_UP  &kp END    &none
+&none  &none     &none     &none      &none      &none  &kp INS        &kp PG_DN  &kp PG_UP  &kp HOME      &kp END    &none
                            &none      &none      &none  &kp RET        &kp BSPC   &kp DEL
             >;
         };
@@ -253,7 +253,7 @@
 &none  &none     &none     &none      &none      &none  &none           &none           &none         &none            &none  &none
 &none  &kp LGUI  &kp LALT  &kp LCTRL  &kp LSHFT  &none  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT  &none  &none
 &none  &none     &none     &none      &none      &none  &msc SCRL_LEFT  &msc SCRL_DOWN  &msc SCRL_UP  &msc SCRL_RIGHT  &none  &none
-                           &none      &none      &none  &mkp MCLK       &mkp LCLK       &mkp RCLK
+                           &none      &none      &none  &mkp LCLK       &mkp RCLK       &mkp MCLK
             >;
         };
     };
